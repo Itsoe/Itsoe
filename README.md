@@ -1,26 +1,27 @@
 # Hi, I'm Itai Matope
 
-I turn business problems into working systems. I spent 10 years at Mukuru, a cross-border money transfer company in Africa, and now I design and deploy business tools using AI-assisted development.
+I turn business problems into working systems. I spent 10 years at Mukuru, a cross-border money transfer company in Africa, and now I design and build business tools using AI-assisted development.
 
 ## Systems I've built
 
 ### Revenue Recovery System
-*Deployed; migrating backend from InsForge to Supabase*
+*Live test version; move to Supabase planned*
 
-Captures leads through customizable landing pages and a sales funnel, then follows up by AI voice call, SMS and WhatsApp.
+Helps direct-selling agents capture leads through customizable landing pages, follow up by SMS, WhatsApp and AI voice call, and track orders and stock.
 
-`Vapi` `Twilio` `PostHog` `Supabase`
+`Next.js` `TypeScript` `InsForge` `Vapi` `Twilio` `WhatsApp` `PostHog`
 
-### Survey Studio
-*Deployed*
+### Survey Tool
+*Internal project; code is private*
 
-Internal tool where administrators create surveys and employees respond anonymously. Replaced a $5,000-a-year subscription.
+Lets administrators build surveys, collect anonymous responses, view results and download PDF reports.
 
-`Supabase` `Vercel`
+`Next.js` `TypeScript` `Supabase`
 
 ### Credentialing Tracker
+*Pilot tested with sample data; code is private*
 
-Connects request forms to a shared tracker with approvals, a dashboard and automatic follow-up reminders.
+Tracks requests from intake to decision, with a dashboard and automatic follow-up reminders.
 
 `Google Apps Script` `Google Sheets`
 
@@ -35,7 +36,7 @@ Connects request forms to a shared tracker with approvals, a dashboard and autom
 
 **Product and analysis:** requirements gathering, user stories, process mapping, Power BI, Salesforce
 
-**Building:** AI-assisted development, Supabase, Vercel, Twilio, Vapi, PostHog
+**Building:** AI-assisted development, Next.js, Supabase, Vercel, Twilio, Vapi, PostHog
 
 ## Education
 
