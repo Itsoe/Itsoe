@@ -2,28 +2,28 @@
 
 I turn business problems into working systems. I spent 10 years at Mukuru, a cross-border money transfer company in Africa, and now I design and build business tools using AI-assisted development.
 
-## Systems I've built
+## Featured project: Revenue Recovery OS
+*Working demo, not yet launched; code is private*
 
-### Revenue Recovery System
-*Live test version; move to Supabase planned*
+**The problem:** independent sellers lose sales through missed calls, forgotten follow-ups and stock running out.
 
-Helps direct-selling agents capture leads through customizable landing pages, follow up by SMS, WhatsApp and AI voice call, and track orders and stock.
+**What I built:** one system that captures leads, follows up and tracks each sale.
 
-`Next.js` `TypeScript` `InsForge` `Vapi` `Twilio` `WhatsApp` `PostHog`
+- **Lead capture:** customizable landing pages and forms that feed a sales funnel
+- **Follow-up:** SMS, WhatsApp and AI voice calling, with consent and opt-out checks
+- **Operations:** orders, stock levels, reorder reminders and a dashboard
+- **Control:** separate workspaces, admin approvals and audit logs
+- **Quality:** automated tests, plus a completed AI test call on the live site
 
-### Survey Tool
-*Internal project; code is private*
+**My role:** I defined the problem, requirements and workflows, directed the build with AI coding tools, and tested the system.
 
-Lets administrators build surveys, collect anonymous responses, view results and download PDF reports.
+`Next.js` `TypeScript` `InsForge` `Vapi` `Twilio` `WhatsApp` `PostHog` `Vercel`
 
-`Next.js` `TypeScript` `Supabase`
+## Other systems
 
-### Credentialing Tracker
-*Pilot tested with sample data; code is private*
+**Survey Tool** (internal project; code is private): build surveys, collect anonymous responses, view results and download PDF reports.
 
-Tracks requests from intake to decision, with a dashboard and automatic follow-up reminders.
-
-`Google Apps Script` `Google Sheets`
+**Credentialing Tracker** (pilot tested with sample data; code is private): track requests from intake to decision, with a dashboard and automatic reminders.
 
 ## Results from my work in payments
 
