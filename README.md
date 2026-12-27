@@ -3,7 +3,7 @@
 I turn business problems into working systems. I spent 10 years at Mukuru, a cross-border money transfer company in Africa, and now I design and build business tools using AI-assisted development.
 
 ## Featured project: Revenue Recovery OS
-*Working demo, not yet launched; code is private*
+*Working demo, not yet launched; code is private* | **[See the full project](https://github.com/Itsoe/revenue-recovery-showcase)**
 
 **The problem:** independent sellers lose sales through missed calls, forgotten follow-ups and stock running out.
 
