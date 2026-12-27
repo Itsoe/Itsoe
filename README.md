@@ -3,9 +3,9 @@
 I turn business problems into working systems. I spent 10 years at Mukuru, a cross-border money transfer company in Africa, and now I design and build business tools using AI-assisted development.
 
 ## Featured project: Revenue Recovery OS
-*Working demo, not yet launched; code is private* | **[See the full project](https://github.com/Itsoe/revenue-recovery-showcase)**
+*Working demo; sign-ups are closed; code is private* | **[Live demo](https://network-marketing-system.vercel.app/)** | **[Project details](https://github.com/Itsoe/revenue-recovery-showcase)**
 
-**The problem:** independent sellers lose sales through missed calls, forgotten follow-ups and stock running out.
+**The problem:** in over a decade in sales, I saw leads collected by hand and follow-up done inconsistently, and customers were lost because of it.
 
 **What I built:** one system that captures leads, follows up and tracks each sale.
 
@@ -13,11 +13,11 @@ I turn business problems into working systems. I spent 10 years at Mukuru, a cro
 - **Follow-up:** SMS, WhatsApp and AI voice calling, with consent and opt-out checks
 - **Operations:** orders, stock levels, reorder reminders and a dashboard
 - **Control:** separate workspaces, admin approvals and audit logs
-- **Quality:** automated tests, plus a completed AI test call on the live site
+- **Quality:** more than 140 automated tests, and a full backend move from InsForge to Supabase
 
-**My role:** I defined the problem, requirements and workflows, directed the build with AI coding tools, and tested the system.
+**My role:** I defined the problem, requirements and architecture, directed the build with Claude Code and Codex, and tested the system.
 
-`Next.js` `TypeScript` `InsForge` `Vapi` `Twilio` `WhatsApp` `PostHog` `Vercel`
+`Next.js` `TypeScript` `Supabase` `Brevo` `Vapi` `Twilio` `WhatsApp` `PostHog` `Vercel`
 
 ## Other systems
 
@@ -36,7 +36,7 @@ I turn business problems into working systems. I spent 10 years at Mukuru, a cro
 
 **Product and analysis:** requirements gathering, user stories, process mapping, Power BI, Salesforce
 
-**Building:** AI-assisted development, Next.js, Supabase, Vercel, Twilio, Vapi, PostHog
+**Building:** AI-assisted development, Next.js, Supabase, Vercel, Brevo, Twilio, Vapi, PostHog
 
 ## Education
 
@@ -44,4 +44,4 @@ I turn business problems into working systems. I spent 10 years at Mukuru, a cro
 - BS in Software Development, BYU–Idaho, in progress
 - Bachelor of Commerce Honors in Economics, Midlands State University, 2014
 
-**Open to product, business analyst and sales operations roles in the US.** [Connect with me on LinkedIn](https://www.linkedin.com/in/itai-matope)
+**Open to product, business analyst, implementation and sales operations roles in the US.** [Connect with me on LinkedIn](https://www.linkedin.com/in/itai-matope)
